@@ -4,7 +4,6 @@ import { fmtDate } from '../../web/src/util.js';
 import { startSilk } from '../../web/src/silk.js';
 import { ACCENTS, FONTS, LOOKS, PAPERS, fontCss, inkOn, lookCss, surfaces } from '../../web/src/pagestyle.js';
 import { bind, makeAccount, makeChatKey, newId, open, openChatKey, seal } from '../../web/src/hub-crypto.js';
-import logo from './logo.json';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 /** el('li.done', {title}, child, 'text') */
@@ -12,11 +11,7 @@ export const el = (tag, props = {}, ...kids) => { const [name, ...cls] = tag.spl
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const seen = (n, f, o = {}) => { const io = new IntersectionObserver((es) => { for (const e of es) f(e.isIntersecting, io); }, o); io.observe(n); return io; };
 
-// ---------- the logo: the hole gives the letters back ----------
-for (const n of $$('[data-logo]')) {
-  const big = n.dataset.logo === 'big';
-  n.innerHTML = `<svg viewBox="60 100 3519 1010" aria-hidden="true"${big ? ' class="alive"' : ''}><path d="${logo.g}"/>${['m', 'i', 'n', 'j'].map((k, i) => `<path class="l" style="--i:${i}" d="${logo[k]}"/>`).join('')}<path d="${logo.o}"/><path class="c" d="${logo.c}"/></svg>`;
-}
+// ---------- silk ----------
 for (const c of $$('.silk')) {
   let silk = null;
   seen(c, (on) => { if (on && !silk) silk = startSilk(c, { still: calm.matches }); else if (!on && silk) { silk.stop?.(); silk = null; } });

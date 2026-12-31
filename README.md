@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/logo-light.svg">
-    <img src="docs/img/logo-dark.svg" alt="GOMINI" width="480">
-  </picture>
+  <img src="docs/img/icon-G-smile.svg" alt="" width="128" height="128">
 </p>
 
 <h1 align="center">GOMINI STUDIO</h1>
@@ -157,3 +154,5 @@ npm run site
 ```
 
 Built-in fonts are under the SIL Open Font License 1.1. Credits for the film on the website are on [its own page](https://gomin1i.github.io/gomini-studio/film-credits.html).
+
+GOMINI STUDIO by [GORI:](https://gori.baby)
