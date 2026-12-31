@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GOMINI STUDIO: pages, calendar, money and people in one app</title>
+  <meta name="description" content="A workspace for Mac and iPhone that understands plain words, looks the way you want and keeps your data on your own device.">
+  <meta name="theme-color" content="#160a0d">
+  <meta property="og:title" content="GOMINI STUDIO">
+  <meta property="og:description" content="Type it the way you'd say it. Pages, calendar, money and people in one app, on your own device.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gomin1i.github.io/gomini-studio/">
+  <meta property="og:image" content="https://gomin1i.github.io/gomini-studio/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#top" aria-label="GOMINI STUDIO, to the top"><span data-logo="small"></span></a>
+  <nav aria-label="Sections"><a href="#look">Style</a><a href="#people">People</a><a href="#files">Files</a><a href="#sync">Sync</a><a href="#privacy">Privacy</a><a href="https://github.com/GOMIN1I/gomini-studio">GitHub</a></nav>
+  <a class="btn small" href="#get">Download</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas class="silk" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <div class="hero-logo" data-logo="big" role="img" aria-label="GOMINI"></div>
+      <h1>Type it the way you’d say it.</h1>
+      <p class="lead">GOMINI STUDIO reads plain words and puts them where they belong: the calendar, your tasks, your money, your pages. It lives on your Mac and iPhone, and so does everything you write.</p>
+      <div class="row"><a class="btn big" data-dmg href="https://github.com/GOMIN1I/gomini-studio/releases/latest/download/GOMINI-Studio.dmg">Download for Mac</a><a class="btn big line" href="https://github.com/GOMIN1I/gomini-studio">View on GitHub</a></div>
+      <p class="fine">macOS 14 or later. No subscription, and no account unless you want to talk to friends.</p>
+    </div>
+    <div class="deskline" id="line">
+      <label for="line-in">Try the Line, it runs right here</label>
+      <textarea id="line-in" rows="2" spellcheck="false" autocomplete="off"></textarea>
+      <ul class="caught" id="line-out" aria-live="polite"></ul>
+      <div class="line-foot"><span id="line-hint">Edit the text or press Add</span><button class="btn small" id="line-add">Add</button></div>
+      <div class="shelves" id="shelves"></div>
+    </div>
+  </div>
+</section>
+
+<section class="morrow" id="morrow">
+  <div class="wrap">
+    <h2>Everything you leave for tomorrow goes to him.</h2>
+    <figure class="reel">
+      <video id="reel" muted loop playsinline preload="none" poster="./video/morrow.webp" src="./video/morrow.mp4" aria-label="A man in a top hat leaves through a door in the sky. Two hands hold a letter: To you, from you, open today."><track kind="captions" srclang="en" label="English" src="./video/morrow.vtt" default></video>
+      <figcaption><p>Mr. Morrow collects whatever people put off. He has quite a pile.</p><div class="row"><button class="btn line small" id="reel-play">Play</button><button class="btn line small" id="reel-sound" aria-pressed="false">Sound on</button><button class="btn small" id="film-open">Watch the film</button></div></figcaption>
+    </figure>
+    <div class="back">
+      <form id="back">
+        <h3>Take one back</h3>
+        <label for="back-in">What have you been putting off?</label>
+        <textarea id="back-in" rows="2" maxlength="120" spellcheck="false">Call the dentist at 4 pm</textarea>
+        <button class="btn">Send it to today</button>
+      </form>
+      <div class="today" id="today"><h3>Today</h3><ul id="today-list" aria-live="polite"></ul><p class="fine" id="today-empty">Nothing here yet. Your letter lands in this list.</p></div>
+    </div>
+  </div>
+  <dialog id="film" aria-label="Mr. Morrow, the film"><form method="dialog"><a href="./film-credits.html">Credits</a><button class="btn line small">Close</button></form><video controls playsinline preload="none" poster="./video/morrow.webp"><track kind="captions" srclang="en" label="English" src="./video/morrow-film.vtt"></video></dialog>
+</section>
+
+<section class="paper tour" id="tour">
+  <div class="wrap">
+    <h2>One app instead of five tabs</h2>
+    <div class="tabs" role="tablist" aria-label="Screens of the app" id="tour-tabs"></div>
+    <figure class="shot" id="tour-shot"></figure>
+    <p class="tour-cap" id="tour-cap" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="look" id="look">
+  <div class="wrap look-in">
+    <div class="look-ctl">
+      <h2>Make it look like you</h2>
+      <p>Every page can have its own paper, ink, fonts and wallpaper. Pick something: this whole section is painted by the same code as the app.</p>
+      <div class="looks" id="looks" role="radiogroup" aria-label="Ready-made styles"></div>
+      <div class="sw"><span id="sw-a">Accent</span><div id="accents" role="radiogroup" aria-labelledby="sw-a"></div></div>
+      <div class="sw"><span id="sw-p">Paper</span><div id="papers" role="radiogroup" aria-labelledby="sw-p"></div></div>
+      <label class="sw"><span>Headings</span><select id="heads"></select></label>
+    </div>
+    <article class="page-demo" id="page-demo" aria-label="Sample page">
+      <h3 contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label="Page title, editable">Night Bakery: the script</h3>
+      <p>A short film. Nine minutes, one kitchen, one baker who works while the city sleeps.</p>
+      <h4>What’s left</h4>
+      <ul class="todo"><li><label><input type="checkbox" checked><span>Storyboard</span></label></li><li><label><input type="checkbox"><span>The oven take</span></label></li><li><label><input type="checkbox"><span>Mixer and footsteps, separately</span></label></li></ul>
+      <p class="quote">No voice-over. <a href="#look">Let the kitchen talk.</a></p>
+    </article>
+  </div>
+  <p class="wrap look-more">You can also bring your own fonts, use a photo or a video as wallpaper, change the size and width of the text, and switch the app between light and dark. A page keeps its look when you send it to a friend.</p>
+</section>
+
+<section class="ink people" id="people">
+  <div class="wrap">
+    <h2>Talk to friends. The server can’t listen.</h2>
+    <p class="lead">Messages, pages and files are encrypted on your device before they leave it. Write something as Mark and watch what the server gets. This demo uses the app’s real encryption, with keys made in your browser a moment ago.</p>
+    <div class="wire">
+      <div class="end"><h3>Mark</h3><div class="msgs" id="msgs-m"></div><form id="say"><input id="say-in" aria-label="Message as Mark" maxlength="160" autocomplete="off" placeholder="January 2 at 4 pm music call"><button class="btn small">Send</button></form></div>
+      <div class="mid"><h3>What the server gets</h3><div class="cipher" id="cipher"></div></div>
+      <div class="end"><h3>Anna</h3><div class="msgs" id="msgs-a"></div></div>
+    </div>
+    <div class="people-more">
+      <figure><img src="./img/person.webp" width="1120" height="1240" loading="lazy" alt="A friend’s profile in the app: name, status, a few words about them, three pages on their showcase and a safety code"></figure>
+      <dl>
+        <dt>Profiles with a showcase</dt><dd>A photo, a status, a few words, and pages you publish. Friends can open them and keep a copy.</dd>
+        <dt>Private chats and groups</dt><dd>Up to 50 people. Write “Friday at 10 shoot” and it becomes a card your friend can add to their own calendar.</dd>
+        <dt>Common time</dt><dd>Two calendars find an hour that suits both of you. Your friend sees when you’re busy, never why.</dd>
+        <dt>Capsules</dt><dd>A message that opens on the day you choose, up to ten years ahead.</dd>
+        <dt>Notes read once</dt><dd>Opened, read, gone from the server.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="files" id="files">
+  <div class="files-photo" id="drop">
+    <img src="./img/hole.webp" width="1080" height="1345" loading="lazy" alt="An empty office with a round black hole in the tiled floor">
+    <div class="files-copy">
+      <h2>Drop any file</h2>
+      <p>Word, Excel, PowerPoint, OpenDocument, calendars and Markdown become real pages and databases. Everything else, from photos to PDF, stays attached.</p>
+      <div class="row"><label class="btn"><input type="file" id="file-in" class="vh">Choose a file</label><button class="btn line" id="file-demo">Use a sample</button></div>
+      <p class="fine">Nothing is uploaded. Your browser reads the file.</p>
+    </div>
+    <div class="files-out" id="file-out" hidden aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="paper sync" id="sync">
+  <div class="wrap">
+    <h2>Two people, one page, right now</h2>
+    <p class="lead">Edit a page together and see each other’s cursor. Mark likes warm paper, Anna doesn’t: the text is shared, the look isn’t.</p>
+    <div class="duo" id="duo"><video muted playsinline preload="none" poster="./video/live-m.webp" src="./video/live-m.mp4" aria-label="Mark’s window: he types while Anna’s text appears"></video><video muted playsinline preload="none" poster="./video/live-a.webp" src="./video/live-a.mp4" aria-label="Anna’s window at the same moment"></video></div>
+    <button class="btn line small" id="duo-btn">Play both windows</button>
+    <div class="offline">
+      <div><h3>Lose the connection. Keep writing.</h3><p>Go offline here, type on both sides, then come back. Both edits survive, because the app merges them letter by letter.</p><button class="btn" id="net" aria-pressed="false">Go offline</button><p class="fine" id="net-say" role="status">Connected</p></div>
+      <label>Mark<textarea id="pad-m" rows="5" spellcheck="false"></textarea></label>
+      <label>Anna<textarea id="pad-a" rows="5" spellcheck="false"></textarea></label>
+    </div>
+    <div class="cols2">
+      <div><h3>Mac and iPhone</h3><p>They find each other on your Wi-Fi and sync when you open the app or press the button. If both changed the same page, the newer edit wins.</p></div>
+      <div><h3>Reminders</h3><p>Events and tasks arrive as system notifications, even when the app is closed. You choose how early. New chat messages show up while the app is running.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="speed" id="speed">
+  <div class="wrap">
+    <h2>Quick with ten thousand tasks</h2>
+    <dl class="nums">
+      <div><dt>Open a page</dt><dd>0.2<i>ms</i></dd></div>
+      <div><dt>Save an edit</dt><dd>0.3<i>ms</i></dd></div>
+      <div><dt>Search everything</dt><dd>3.9<i>ms</i></dd></div>
+      <div><dt>Load the whole database</dt><dd>42<i>ms</i></dd></div>
+    </dl>
+    <p class="fine">Median time for the local server to answer with 10,003 tasks on a MacBook with M4 Pro. Drawing the screen comes on top. A chat message reached the other window in 179 ms, both windows and the server being on that same Mac.</p>
+  </div>
+</section>
+
+<section class="ink privacy" id="privacy">
+  <div class="wrap">
+    <h2>What stays with you, and what doesn’t</h2>
+    <div class="ledger">
+      <div><h3>Stays on your device</h3><ul><li>Pages, databases, events and money</li><li>Your password and private key in readable form</li><li>The text of chats, and of pages you send or edit together</li><li>Files you open or export</li></ul></div>
+      <div><h3>A GOMINI Hub server can see</h3><ul><li>Usernames, profiles and pages on a showcase</li><li>Who is friends with whom, who writes to whom and when</li><li>The size of files and the opening date of capsules</li><li>Nothing at all, if you never make an account</li></ul></div>
+    </div>
+    <p class="note">Encryption is AES-256-GCM with keys exchanged over P-256. There is no forward secrecy: someone who gets your password can read stored messages. No outside expert has audited the code yet. It’s all on GitHub, so anyone can check.</p>
+  </div>
+</section>
+
+<section class="paper rest" id="more">
+  <div class="wrap">
+    <h2>And the rest of your day</h2>
+    <div class="rest-grid">
+      <div class="r-cal"><img src="./img/m-cal.webp" width="780" height="1691" loading="lazy" alt="Calendar on iPhone, three days side by side"><div><h3>Calendar</h3><p>Day, week, month and a widget for the iPhone home screen. Tick things off without opening the app.</p></div></div>
+      <div class="r-money"><div><h3>Money</h3><p>Write “coffee $4” in the Line. Income, expenses, regular payments and the balance count themselves.</p></div><img src="./img/money-s.webp" srcset="./img/money-s.webp 1000w, ./img/money.webp 2000w" sizes="(max-width:800px) 100vw, 60vw" width="1000" height="625" loading="lazy" alt="The Money page with income, expenses and a yearly chart"></div>
+      <div class="r-ai"><h3>Your AI agent can work here too</h3><p>Claude, Codex, Cursor and others connect over MCP and get 16 tools for your pages and databases. The server runs on your computer.</p><pre><code>claude mcp add gomini-studio -- node "$PWD/mcp/server.mjs"</code></pre></div>
+      <div class="r-said"><h3>Prefer talking?</h3><p>Our other app, <a href="https://gomin1i.github.io/saidright/">Saidright</a>, turns speech into clean text at the cursor. Say it out loud, and the letters never pile up.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="get" id="get">
+  <canvas class="silk" aria-hidden="true"></canvas>
+  <div class="wrap get-in">
+    <h2>Get it running</h2>
+    <ol>
+      <li><b>Download the DMG</b> and drag GOMINI Studio to Applications.</li>
+      <li><b>Open it once, then allow it.</b> The app isn’t notarized by Apple yet, so macOS stops the first launch. Go to System Settings, Privacy &amp; Security and press Open Anyway.</li>
+      <li><b>Pick a language and a look.</b> You can change both later.</li>
+      <li><b>Press ⌘J</b> and write down the first thing on your mind.</li>
+    </ol>
+    <div class="row"><a class="btn big" data-dmg href="https://github.com/GOMIN1I/gomini-studio/releases/latest/download/GOMINI-Studio.dmg">Download for Mac</a><a class="btn big line" href="https://github.com/GOMIN1I/gomini-studio#run-it-from-source">Run it from source</a></div>
+  </div>
+</section>
+
+<section class="paper faq" id="faq">
+  <div class="wrap faq-in">
+    <h2>Fair questions</h2>
+    <div>
+      <details><summary>How do I get it on an iPhone?</summary><p>Build it yourself in Xcode from the same project; iOS 17 or later. It isn’t in the App Store. With a free Apple account the app has to be installed again every seven days.</p></details>
+      <details><summary>Do chats work right after download?</summary><p>They need a GOMINI Hub, a small server for accounts and messages. We don’t run a public one. You or a friend can start your own with one command, <code>npm run hub</code>, and invite people to it. Everything else works without it.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. Pages, databases, calendar, money and export need no connection. Edits to a shared page wait and are delivered later.</p></details>
+      <details><summary>Can I leave with my data?</summary><p>Any page exports to Word, PowerPoint, Markdown, HTML or PDF, a database to Excel, CSV or a calendar file. The whole studio exports as one file.</p></details>
+      <details><summary>Can databases be edited together?</summary><p>Not yet. Two people can edit an ordinary page at the same time. A database travels as a copy.</p></details>
+      <details><summary>Which languages does it speak?</summary><p>Eight, listed below. The Line understands dates, times and sums in all of them.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ink foot">
+  <div class="wrap">
+    <div class="foot-logo" data-logo="big" role="img" aria-label="GOMINI"></div>
+    <div class="foot-cols">
+      <div><h3>The app speaks</h3><ul class="langs"><li lang="en">English</li><li lang="ru">Русский</li><li lang="uk">Українська</li><li lang="es">Español</li><li lang="de">Deutsch</li><li lang="fr">Français</li><li lang="zh">简体中文</li><li lang="ja">日本語</li></ul></div>
+      <div><h3>Links</h3><ul><li><a href="https://github.com/GOMIN1I/gomini-studio">Code on GitHub</a></li><li><a href="https://github.com/GOMIN1I/gomini-studio/releases">All versions</a></li><li><a href="https://github.com/GOMIN1I/gomini-studio/issues">Report a problem</a></li><li><a href="https://gomin1i.github.io/saidright/">Saidright</a></li></ul></div>
+    </div>
+    <p class="waiting">Mr. Morrow is still waiting. Let him.</p>
+  </div>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

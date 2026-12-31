@@ -1,0 +1,11 @@
+node_modules
+data
+production
+backups
+apple
+docs
+.git
+.env
+.env.*
+*.db
+hub-data

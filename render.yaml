@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: gomini-studio
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: GOMINI_DATA_REPO
+        sync: false # git@github.com:you/your-private-data-repo.git
+      - key: GOMINI_MCP_KEY
+        sync: false
+      - key: GOMINI_DEPLOY_KEY
+        sync: false

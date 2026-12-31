@@ -1,0 +1,148 @@
+{
+"Доход": [
+"Einnahme",
+"Income",
+"Ingreso",
+"Revenu",
+"Дохід",
+"収入",
+"收入"
+],
+"Расход": [
+"Ausgabe",
+"Dépense",
+"Expense",
+"Gasto",
+"Витрата",
+"支出"
+],
+"В работе": [
+"En cours",
+"En curso",
+"In Arbeit",
+"In progress",
+"У роботі",
+"进行中",
+"進行中"
+],
+"Опубликовано": [
+"Publicado",
+"Published",
+"Publié",
+"Veröffentlicht",
+"Опубліковано",
+"公開済み",
+"已发布"
+],
+"Архив": [
+"Archiv",
+"Archive",
+"Archivo",
+"Архів",
+"アーカイブ",
+"归档"
+],
+"Идея": [
+"Idea",
+"Idee",
+"Idée",
+"Ідея",
+"アイデア",
+"想法"
+],
+"Прочее": [
+"Divers",
+"Other",
+"Otros",
+"Sonstiges",
+"Інше",
+"その他",
+"其他"
+],
+"Без стадии": [
+"No stage",
+"Ohne Status",
+"Sans étape",
+"Sin fase",
+"Без стадії",
+"无阶段",
+"段階なし"
+],
+"Готово": [
+"Done",
+"Fertig",
+"Listo",
+"Terminé",
+"Готово",
+"完了",
+"完成"
+],
+"Личное": [
+"Personal",
+"Personnel",
+"Privat",
+"Особисте",
+"个人",
+"個人"
+],
+"Работа": [
+"Arbeit",
+"Trabajo",
+"Travail",
+"Work",
+"Робота",
+"仕事",
+"工作"
+],
+"Проекты": [
+"Projects",
+"Projekte",
+"Projets",
+"Proyectos",
+"Проєкти",
+"プロジェクト",
+"项目"
+],
+"Семья": [
+"Familia",
+"Familie",
+"Famille",
+"Family",
+"Родина",
+"家庭",
+"家族"
+],
+"Спорт": [
+"Deporte",
+"Sport",
+"Спорт",
+"运动",
+"運動"
+],
+"Учёба": [
+"Estudios",
+"Lernen",
+"Study",
+"Études",
+"Навчання",
+"勉強",
+"学习"
+],
+"Здоровье": [
+"Gesundheit",
+"Health",
+"Salud",
+"Santé",
+"Здоров’я",
+"健康"
+],
+"Дела": [
+"Affaires",
+"Erledigungen",
+"Errands",
+"Recados",
+"Справи",
+"杂事",
+"用事"
+]
+}
